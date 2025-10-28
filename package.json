@@ -1,0 +1,12 @@
+{
+    "name": "express-pwa-example",
+    "version": "1.0.0",
+    "description": "Simple Express-based PWA",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.21.2"
+    }
+}
